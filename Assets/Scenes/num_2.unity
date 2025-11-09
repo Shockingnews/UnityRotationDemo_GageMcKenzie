@@ -362,8 +362,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cube: {fileID: 1926464341}
-  ampltude: 1
-  scale: 0.1
+  ampltude: 100
+  scale: 0.2
 --- !u!1 &1926464341
 GameObject:
   m_ObjectHideFlags: 0
