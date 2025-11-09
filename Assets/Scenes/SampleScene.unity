@@ -808,6 +808,7 @@ MonoBehaviour:
   enemy: {fileID: 944321771}
   upTarget: {fileID: 951247837}
   scale: 5
+  active: 1
 --- !u!65 &979606846
 BoxCollider:
   m_ObjectHideFlags: 0

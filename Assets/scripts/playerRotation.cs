@@ -8,6 +8,7 @@ public class playerRotation : MonoBehaviour
     
 
     public float scale;
+    public bool active;
 
     
     static Vector3 upward;
@@ -33,9 +34,12 @@ public class playerRotation : MonoBehaviour
 
         
 
-
-        //upward = upTarget.transform.position - transform.position;
-        //transform.rotation = Quaternion.LookRotation(looking, upward);
+        if (active)
+        {
+            upward = upTarget.transform.position - transform.position;
+            transform.rotation = Quaternion.LookRotation(looking, upward);
+        }
         
+
     }
 }
